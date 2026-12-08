@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: savevid-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: COOKIES_TEXT
+        sync: false
